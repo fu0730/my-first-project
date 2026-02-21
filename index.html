@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自己紹介</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Hiragino Maru Gothic Pro", "Rounded Mplus 1c", sans-serif;
+      background: linear-gradient(135deg, #f48fb1, #f8bbd0, #f06292, #fce4ec);
+      background-size: 400% 400%;
+      animation: gradientShift 8s ease infinite;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      max-width: 480px;
+      width: 100%;
+      padding: 48px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #f48fb1, #ce93d8, #90caf9, #80cbc4);
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f48fb1, #ce93d8);
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 56px;
+      box-shadow: 0 4px 16px rgba(244, 143, 177, 0.3);
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #5c3d6e;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #b39ddb;
+      margin-bottom: 32px;
+      letter-spacing: 2px;
+    }
+
+    .section {
+      background: #fafafa;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      text-align: left;
+      transition: transform 0.2s;
+    }
+
+    .section:hover {
+      transform: translateY(-2px);
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 13px;
+      color: #b39ddb;
+      font-weight: bold;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-title .icon {
+      font-size: 18px;
+    }
+
+    .section-content {
+      font-size: 20px;
+      color: #4a4a4a;
+      line-height: 1.8;
+    }
+
+    .tag {
+      display: inline-block;
+      background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+      color: #7b4f8a;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 18px;
+      margin: 3px 4px;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">&#x1F431;</div>
+    <h1>Fu</h1>
+    <p class="subtitle">SELF INTRODUCTION</p>
+
+    <div class="section">
+      <div class="section-title">
+        <span class="icon">&#x2728;</span> 趣味
+      </div>
+      <div class="section-content">
+        <span class="tag">プログラミング</span>
+        <span class="tag">読書</span>
+        <span class="tag">音楽鑑賞</span>
+        <span class="tag">散歩</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <span class="icon">&#x1F354;</span> 好きな食べ物
+      </div>
+      <div class="section-content">
+        <span class="tag">ラーメン</span>
+        <span class="tag">寿司</span>
+        <span class="tag">カレー</span>
+        <span class="tag">チョコレート</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <span class="icon">&#x1F4AC;</span> ひとこと
+      </div>
+      <div class="section-content">
+        よろしくお願いします！<br>
+        一緒に楽しいものを作りましょう！
+      </div>
+    </div>
+
+    <p class="footer">made with love</p>
+  </div>
+</body>
+</html>
